@@ -78,7 +78,7 @@ export default async function Profile({
       <div className="max-w-5xl rounded-lg bg-[#121D24] p-10 pt-20">
         <h1 className="text-3xl font-bold">Financial Assets</h1>
         <div className="grid grid-cols-4 gap-5 p-8">
-          {billInfo.financialAssets.map((financial, index) => (
+          {billInfo.financialAssets?.map((financial, index) => (
             <FinancialAsset key={index} {...financial} />
           ))}
         </div>
